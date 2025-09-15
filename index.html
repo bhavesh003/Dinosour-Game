@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Dinosaur Game</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="game">
+        <div class="score">Score: <span id="score">0</span></div>
+        <div class="high-score">High Score: <span id="high-score">0</span></div>
+        <div id="dino"></div>
+    </div>
+    <div class="instructions">
+        Press Space to Jump | P to Pause/Resume
+    </div>
+    <div id="game-over" class="hidden">
+        <div class="game-over-text">Game Over!</div>
+        <div class="final-score">Your Score: <span id="final-score"></span></div>
+        <button id="restart-button">Restart</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
